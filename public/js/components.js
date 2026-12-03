@@ -21,6 +21,7 @@ export const ICONS = {
   phone: icon(18, "0 0 24 24", `<path d="M5.5 4h3.2c.4 0 .8.3.9.7l.9 3.1c.1.4 0 .8-.3 1.1l-1.5 1.3a12.5 12.5 0 0 0 5.1 5.1l1.3-1.5c.3-.3.7-.4 1.1-.3l3.1.9c.4.1.7.5.7.9v3.2c0 .6-.5 1.1-1.1 1.1C10.9 19.6 4.4 13.1 4.4 5.1 4.4 4.5 4.9 4 5.5 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>`),
   linkedin: icon(18, "0 0 24 24", `<path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM20.44 13.02c0-3.14-1.68-4.8-4.28-4.8-1.79 0-2.68.99-3.14 1.71V8.5H9.65v11h3.37v-6.14c0-.34.03-.67.13-.91.27-.67.88-1.36 1.92-1.36 1.34 0 1.99 1.02 1.99 2.51v5.9h3.38v-6.48Z"/>`, 1),
   github: icon(18, "0 0 24 24", `<path d="M12 2C6.48 2 2 6.48 2 12.02c0 4.42 2.87 8.18 6.84 9.5.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10.02 10.02 0 0 0 22 12.02C22 6.48 17.52 2 12 2Z"/>`, 1),
+  instagram: icon(18, "0 0 24 24", `<rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/>`),
   copy: icon(14, "0 0 24 24", `<rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="1.7"/>`),
 };
 
@@ -41,6 +42,7 @@ export function assembleContactChannels(p) {
       { key: "phone", label: p.phone.label, value: tel, href: `tel:${p.phone.countryPrefix}${p.phone.part1}${p.phone.part2}` },
       { key: "linkedin", label: p.linkedin.label, value: p.linkedin.display, href: p.linkedin.url, ext: 1 },
       { key: "github", label: p.github.label, value: p.github.display, href: p.github.url, ext: 1 },
+      ...(p.instagram ? [{ key: "instagram", label: p.instagram.label, value: p.instagram.display, href: p.instagram.url, ext: 1 }] : []),
     ],
   };
 }
