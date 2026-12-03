@@ -1,0 +1,34 @@
+{
+  "eyebrow": "CONTACT",
+  "headingBefore": "Get in ",
+  "headingAccent": "touch.",
+  "lead": "Direct channels for AI engineering roles, technical collaborations, and project inquiries.",
+  "email": {
+    "label": "Email",
+    "user": "pranavsaibhagath",
+    "domain": "gmail.com"
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "baseUrl": "https://wa.me/",
+    "countryCode": "91",
+    "part1": "85001",
+    "part2": "64309"
+  },
+  "phone": {
+    "label": "Call",
+    "countryPrefix": "+91",
+    "part1": "85001",
+    "part2": "64309"
+  },
+  "linkedin": {
+    "label": "LinkedIn",
+    "display": "linkedin.com/in/pranav-sai-bhagath",
+    "url": "https://www.linkedin.com/in/pranav-sai-bhagath/"
+  },
+  "github": {
+    "label": "GitHub",
+    "display": "github.com/pranav-bhagath19",
+    "url": "https://github.com/pranav-bhagath19"
+  }
+}

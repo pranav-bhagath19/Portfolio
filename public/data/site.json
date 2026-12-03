@@ -1,0 +1,45 @@
+{
+  "brand": {
+    "name": "pranav",
+    "fullName": "Pranav Sai Bhagath",
+    "location": "Bhimavaram, India",
+    "tagline": "AI Engineer"
+  },
+  "announcement": {
+    "text": "Open to AI engineering roles and collaborations",
+    "links": [
+      {
+        "label": "Get in touch",
+        "url": "/#contact",
+        "external": false
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/pranav-bhagath19",
+        "external": true
+      }
+    ]
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Projects", "href": "/projects" },
+    { "label": "Stack", "href": "/stack" },
+    { "label": "Achievements", "href": "/achievements" }
+  ],
+  "navCta": {
+    "label": "Get in touch",
+    "href": "/#contact",
+    "external": false
+  },
+  "footer": {
+    "copyrightName": "Pranav Sai Bhagath",
+    "location": "Bhimavaram",
+    "socials": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/pranav-bhagath19",
+        "icon": "github"
+      }
+    ]
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "eyebrow": "AI SYSTEMS MAP",
+  "headingBefore": "Stack by ",
+  "headingAccent": "layer.",
+  "lead": "Tools mapped from data ingestion to edge delivery, linked to the repositories where they run.",
+  "teaser": {
+    "eyebrow": "THE TOOLKIT",
+    "headingBefore": "An evidence-based ",
+    "headingAccent": "AI systems map.",
+    "description": "Five layers from data indexing to delivery, traced directly to requirements.txt, package.json, and repository READMEs.",
+    "layersPreview": [
+      "Data",
+      "Models",
+      "Orchestration and agents",
+      "Inference and performance",
+      "Delivery"
+    ],
+    "ctaLabel": "Explore the systems map",
+    "ctaHref": "/stack"
+  },
+  "filters": ["All", "LLMs", "Agents", "CV", "ML"],
+  "layers": [
+    {
+      "id": "data",
+      "number": "01",
+      "title": "Data",
+      "tools": [
+        {
+          "name": "Vector databases",
+          "use": "Approximate nearest-neighbor indexing (hnswlib) for document chunks and semantic retrieval.",
+          "categories": ["LLMs", "Agents"],
+          "repos": [
+            { "name": "gdg-ragbot", "url": "https://github.com/pranav-bhagath19/gdg-ragbot" },
+            { "name": "gdg-rag-chatbot", "url": "https://github.com/pranav-bhagath19/gdg-rag-chatbot" }
+          ]
+        },
+        {
+          "name": "pandas",
+          "use": "Tabular dataset loading, cleaning, and feature preparation prior to training.",
+          "categories": ["ML"],
+          "repos": [
+            { "name": "TITANIC-SURVIVAL", "url": "https://github.com/pranav-bhagath19/TITANIC-SURVIVAL" },
+            { "name": "Bank-Marketing", "url": "https://github.com/pranav-bhagath19/Bank-Marketing" },
+            { "name": "HEART-DISEASE-PREDICTION", "url": "https://github.com/pranav-bhagath19/HEART-DISEASE-PREDICTION" },
+            { "name": "Satyacheck", "url": "https://github.com/pranav-bhagath19/Satyacheck" },
+            { "name": "RAVEN", "url": "https://github.com/pranav-bhagath19/RAVEN" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "number": "02",
+      "title": "Models",
+      "tools": [
+        {
+          "name": "PyTorch",
+          "use": "Deep learning model training, custom architectures, and tensor experimentation.",
+          "categories": ["ML", "CV", "LLMs"],
+          "repos": []
+        },
+        {
+          "name": "TensorFlow",
+          "use": "Neural network prototyping and model training workflows.",
+          "categories": ["ML", "CV"],
+          "repos": []
+        },
+        {
+          "name": "scikit-learn",
+          "use": "Classical classification, preprocessing pipelines, and model evaluation on tabular and text features.",
+          "categories": ["ML"],
+          "repos": [
+            { "name": "Satyacheck", "url": "https://github.com/pranav-bhagath19/Satyacheck" },
+            { "name": "RAVEN", "url": "https://github.com/pranav-bhagath19/RAVEN" },
+            { "name": "Bank-Marketing", "url": "https://github.com/pranav-bhagath19/Bank-Marketing" },
+            { "name": "HEART-DISEASE-PREDICTION", "url": "https://github.com/pranav-bhagath19/HEART-DISEASE-PREDICTION" },
+            { "name": "TITANIC-SURVIVAL", "url": "https://github.com/pranav-bhagath19/TITANIC-SURVIVAL" }
+          ]
+        },
+        {
+          "name": "Hugging Face Transformers",
+          "use": "Open-weight embedding models (sentence-transformers) and transformer inference.",
+          "categories": ["LLMs", "ML"],
+          "repos": [
+            { "name": "gdg-ragbot", "url": "https://github.com/pranav-bhagath19/gdg-ragbot" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orchestration",
+      "number": "03",
+      "title": "Orchestration and agents",
+      "tools": [
+        {
+          "name": "LangGraph",
+          "use": "Stateful multi-step agent graphs with explicit control flow and verification.",
+          "categories": ["Agents", "LLMs"],
+          "repos": [
+            { "name": "StratOS-AI", "url": "https://github.com/pranav-bhagath19/StratOS-AI" }
+          ]
+        },
+        {
+          "name": "LangChain",
+          "use": "Structured LLM calls, prompt composition, and tool bindings.",
+          "categories": ["Agents", "LLMs"],
+          "repos": [
+            { "name": "StratOS-AI", "url": "https://github.com/pranav-bhagath19/StratOS-AI" }
+          ]
+        },
+        {
+          "name": "RAG",
+          "use": "Document parsing, vector retrieval, and grounded LLM responses over PDF, Excel, and Word files.",
+          "categories": ["LLMs", "Agents"],
+          "repos": [
+            { "name": "gdg-ragbot", "url": "https://github.com/pranav-bhagath19/gdg-ragbot" },
+            { "name": "gdg-rag-chatbot", "url": "https://github.com/pranav-bhagath19/gdg-rag-chatbot" }
+          ]
+        },
+        {
+          "name": "MCP",
+          "use": "Model Context Protocol servers and standardized tool interfaces for agents.",
+          "categories": ["Agents", "LLMs"],
+          "repos": []
+        },
+        {
+          "name": "n8n",
+          "use": "Webhook-driven workflow automation connecting LLM steps to external services.",
+          "categories": ["Agents"],
+          "repos": []
+        }
+      ]
+    },
+    {
+      "id": "inference",
+      "number": "04",
+      "title": "Inference and performance",
+      "tools": [
+        {
+          "name": "CUDA",
+          "use": "GPU-accelerated tensor execution and low-latency local model inference.",
+          "categories": ["LLMs", "CV", "ML"],
+          "repos": []
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "number": "05",
+      "title": "Delivery",
+      "tools": [
+        {
+          "name": "Python",
+          "use": "Primary language for ML training, FastAPI services, and automation scripts.",
+          "categories": ["ML", "LLMs", "Agents", "CV"],
+          "repos": [
+            { "name": "StratOS-AI", "url": "https://github.com/pranav-bhagath19/StratOS-AI" },
+            { "name": "RAVEN", "url": "https://github.com/pranav-bhagath19/RAVEN" },
+            { "name": "Satyacheck", "url": "https://github.com/pranav-bhagath19/Satyacheck" },
+            { "name": "gdg-ragbot", "url": "https://github.com/pranav-bhagath19/gdg-ragbot" },
+            { "name": "Edge-ai-p-m", "url": "https://github.com/pranav-bhagath19/Edge-ai-p-m" },
+            { "name": "Certificate-Automation", "url": "https://github.com/pranav-bhagath19/Certificate-Automation" }
+          ]
+        },
+        {
+          "name": "TypeScript",
+          "use": "Type-safe frontends and interactive AI product interfaces.",
+          "categories": ["LLMs", "Agents"],
+          "repos": [
+            { "name": "gdg-rag-chatbot", "url": "https://github.com/pranav-bhagath19/gdg-rag-chatbot" },
+            { "name": "Skill-Growth-Navigator", "url": "https://github.com/pranav-bhagath19/Skill-Growth-Navigator" },
+            { "name": "StratOS-AI", "url": "https://github.com/pranav-bhagath19/StratOS-AI" },
+            { "name": "Vibhava-Collections", "url": "https://github.com/pranav-bhagath19/Vibhava-Collections" }
+          ]
+        },
+        {
+          "name": "REST APIs",
+          "use": "FastAPI and Node.js endpoints exposing model inference, retrieval, and agent runs.",
+          "categories": ["ML", "LLMs", "Agents"],
+          "repos": [
+            { "name": "StratOS-AI", "url": "https://github.com/pranav-bhagath19/StratOS-AI" },
+            { "name": "RAVEN", "url": "https://github.com/pranav-bhagath19/RAVEN" },
+            { "name": "Satyacheck", "url": "https://github.com/pranav-bhagath19/Satyacheck" },
+            { "name": "gdg-ragbot", "url": "https://github.com/pranav-bhagath19/gdg-ragbot" },
+            { "name": "Yatrasuraksha-Backend", "url": "https://github.com/pranav-bhagath19/Yatrasuraksha-Backend" }
+          ]
+        },
+        {
+          "name": "Cloudflare",
+          "use": "Static asset hosting, security headers, and clean-URL routing via Wrangler.",
+          "categories": ["LLMs", "Agents", "ML"],
+          "repos": [
+            { "name": "Portfolio", "url": "https://github.com/pranav-bhagath19/Portfolio" }
+          ]
+        }
+      ]
+    }
+  ]
+}

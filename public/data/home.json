@@ -1,0 +1,127 @@
+{
+  "hero": {
+    "eyebrow": "AI ENGINEER · ML · DL · AGENTIC AI",
+    "badgeText": "AI ENGINEER · BUILDING · SHIPPING ·",
+    "wordmark": "PRANAV",
+    "portrait": {
+      "src": "/img/portrait-cutout.webp",
+      "alt": "Pranav Sai Bhagath, AI Engineer",
+      "width": 670,
+      "height": 839
+    },
+    "floatingCards": [
+      {
+        "position": "tl",
+        "icon": "spark",
+        "title": "LLMs and GenAI",
+        "subtitle": "Fine-tuning, RAG pipelines and evals"
+      },
+      {
+        "position": "bl",
+        "icon": "nodes",
+        "title": "Agentic systems",
+        "subtitle": "LangGraph workflows, tool use and n8n"
+      },
+      {
+        "position": "tr",
+        "icon": "chip",
+        "title": "CUDA and inference",
+        "subtitle": "Quantization, batching and low-latency serving"
+      },
+      {
+        "position": "br",
+        "icon": "cube",
+        "title": "Hugging Face",
+        "subtitle": "Open weights, datasets and model hubs"
+      }
+    ],
+    "headlineBefore": "I build models, agents and the systems that ",
+    "headlineItalic": "serve them.",
+    "lead": "Pranav Sai Bhagath — Organizer, GDG On Campus VITB · Technical Lead, AWS Cloud Club VITB, based in Bhimavaram.",
+    "primaryCta": { "label": "View projects", "href": "/projects" },
+    "secondaryCta": {
+      "label": "Get in touch",
+      "href": "/#contact",
+      "external": false
+    },
+    "corners": [
+      "9x hackathon winner",
+      "Less hype. More shipped."
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "CAPABILITIES",
+    "headingBefore": "From notebook to ",
+    "headingAccent": "production.",
+    "ctaLabel": "Explore projects",
+    "ctaHref": "/projects",
+    "items": [
+      {
+        "title": "Machine learning and deep learning",
+        "description": "Model training, evaluation, PyTorch, and classical ML on tabular data.",
+        "href": "/projects",
+        "variant": "wave"
+      },
+      {
+        "title": "LLMs and generative AI",
+        "description": "Fine-tuning, RAG, prompt and eval design, and Hugging Face ecosystems.",
+        "href": "/projects",
+        "variant": "orb"
+      },
+      {
+        "title": "Agentic AI",
+        "description": "LangChain, LangGraph, tool use, multi-step workflows, and n8n automations.",
+        "href": "/projects",
+        "variant": "blocks"
+      },
+      {
+        "title": "Inference and performance",
+        "description": "CUDA, batching, quantization, and predictable model serving.",
+        "href": "/stack",
+        "variant": "bolt"
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "PROCESS",
+    "headingLine1": "A simple process.",
+    "headingLine2Before": "A real ",
+    "headingLine2Accent": "result.",
+    "image": {
+      "src": "/img/process-ring.webp",
+      "alt": "Glossy dark torus ring with an orange light trail",
+      "width": 720,
+      "height": 656
+    },
+    "steps": [
+      {
+        "number": "01",
+        "title": "Frame the problem",
+        "description": "Define the task boundary, failure modes, and evaluation metric before choosing a model."
+      },
+      {
+        "number": "02",
+        "title": "Build and evaluate",
+        "description": "Iterate quickly on datasets, retrieval, or agent graphs with repeatable evals instead of guesswork."
+      },
+      {
+        "number": "03",
+        "title": "Ship and monitor",
+        "description": "Optimize inference latency, expose clean APIs, and observe real outputs in production."
+      }
+    ]
+  },
+  "stats": [
+    { "value": "9", "accent": "x", "label": "Hackathon wins" },
+    { "value": "AWS Club", "label": "Technical Lead, VITB" },
+    { "id": "stat-repos", "value": "27", "label": "Public GitHub repos" }
+  ],
+  "ctaBar": {
+    "headingBefore": "Let's build something that ",
+    "headingAccent": "works.",
+    "subtitle": "Available for AI engineering roles, applied research, and technical collaborations.",
+    "buttonLabel": "Get in touch",
+    "buttonHref": "/#contact",
+    "external": false
+  }
+}

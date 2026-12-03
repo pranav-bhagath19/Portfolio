@@ -1,0 +1,69 @@
+[
+  {
+    "org": "Qiskit Fall Fest 2026, Vishnu Institute of Technology",
+    "roles": [
+      {
+        "title": "Organizer",
+        "start": "2026-10",
+        "end": "present",
+        "mode": "On-site",
+        "skills": ["Team Building", "Event Management"]
+      }
+    ]
+  },
+  {
+    "org": "GDG On Campus, Vishnu Institute of Technology",
+    "roles": [
+      {
+        "title": "Organizer",
+        "start": "2026-10",
+        "end": "present"
+      },
+      {
+        "title": "Artificial Intelligence Lead",
+        "type": "Internship",
+        "start": "2025-09",
+        "end": "2026-11",
+        "skills": ["Natural Language Processing", "Reinforcement Learning"]
+      }
+    ]
+  },
+  {
+    "org": "AWS Cloud Club VITB",
+    "roles": [
+      {
+        "title": "Technical Lead",
+        "start": "2026-04",
+        "end": "present"
+      }
+    ]
+  },
+  {
+    "org": "Orionac Pvt. Ltd",
+    "roles": [
+      {
+        "title": "AI/ML Developer",
+        "type": "Internship",
+        "start": "2026-02",
+        "end": "2026-05",
+        "mode": "Remote",
+        "skills": ["Large Language Models (LLM)", "Machine Learning"],
+        "proof": {
+          "label": "Internship completion letter",
+          "url": ""
+        }
+      }
+    ]
+  },
+  {
+    "org": "E-Cell VITB",
+    "roles": [
+      {
+        "title": "PR & HR Associate",
+        "start": "2025-06",
+        "end": "2025-12",
+        "skills": ["Team Building", "Team Management"]
+      }
+    ]
+  }
+]
