@@ -38,7 +38,7 @@
       "repoUrl": "https://github.com/pranav-bhagath19/StratOS-AI",
       "demoUrl": "",
       "image": "",
-      "screen": ""
+      "screen": "/img/projects/stratos-ai.webp"
     },
     {
       "id": "raven",
@@ -57,7 +57,7 @@
       "repoUrl": "https://github.com/pranav-bhagath19/RAVEN",
       "demoUrl": "https://cheerful-salamander-d54f5c.netlify.app/",
       "image": "",
-      "screen": ""
+      "screen": "/img/projects/raven.webp"
     },
     {
       "id": "gdg-rag-chatbot",
