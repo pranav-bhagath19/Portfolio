@@ -113,7 +113,7 @@
   },
   "stats": [
     { "value": "9", "accent": "x", "label": "Hackathon wins" },
-    { "value": "AWS Club", "label": "Technical Lead, VITB" },
+    { "value": "GDG VITB", "label": "Organizer, On Campus" },
     { "id": "stat-repos", "value": "27", "label": "Public GitHub repos" }
   ],
   "ctaBar": {

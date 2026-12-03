@@ -5,14 +5,14 @@
   "lead": "Tools mapped from data ingestion to edge delivery, linked to the repositories where they run.",
   "teaser": {
     "eyebrow": "THE TOOLKIT",
-    "headingBefore": "An evidence-based ",
-    "headingAccent": "AI systems map.",
-    "description": "Five layers from data indexing to delivery, traced directly to requirements.txt, package.json, and repository READMEs.",
+    "headingBefore": "The ",
+    "headingAccent": "toolkit.",
+    "description": "Five layers from data ingestion to production delivery across ML, LLMs, and agentic systems.",
     "layersPreview": [
       "Data",
       "Models",
-      "Orchestration and agents",
-      "Inference and performance",
+      "Orchestration",
+      "Inference",
       "Delivery"
     ],
     "ctaLabel": "Explore the systems map",

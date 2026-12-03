@@ -26,28 +26,38 @@
       "repoName": "StratOS-AI",
       "title": "StratOS AI",
       "description": "Autonomous competitive intelligence platform that turns live public-web signals into verified executive action briefs.",
-      "tags": ["Agents", "LLM", "Full-stack"],
-      "tech": "Next.js 16 · FastAPI · LangGraph · OpenRouter",
+      "tags": [
+        "Agents",
+        "LLM",
+        "Full-stack"
+      ],
+      "tech": "Next.js 16 \u00b7 FastAPI \u00b7 LangGraph \u00b7 OpenRouter",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/StratOS-AI",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "raven",
       "repoName": "RAVEN",
       "title": "RAVEN",
       "description": "Autonomous revenue-recovery and payment-verification engine combining probabilistic intelligence with deterministic financial controls.",
-      "tags": ["Agents", "LLM", "Full-stack"],
-      "tech": "Python · FastAPI · Next.js · Firebase",
+      "tags": [
+        "Agents",
+        "LLM",
+        "Full-stack"
+      ],
+      "tech": "Python \u00b7 FastAPI \u00b7 Next.js \u00b7 Firebase",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/RAVEN",
       "demoUrl": "https://cheerful-salamander-d54f5c.netlify.app/",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "gdg-rag-chatbot",
@@ -55,155 +65,194 @@
       "secondaryRepoName": "gdg-ragbot",
       "title": "GDG RAG Chatbot",
       "description": "Document RAG chatbot system using sentence-transformers, hnswlib vector search, and Groq with Gemini fallback for PDF, Excel, and Word files.",
-      "tags": ["RAG", "LLM", "Full-stack"],
-      "tech": "FastAPI · TypeScript · sentence-transformers · hnswlib",
+      "tags": [
+        "RAG",
+        "LLM",
+        "Full-stack"
+      ],
+      "tech": "FastAPI \u00b7 TypeScript \u00b7 sentence-transformers \u00b7 hnswlib",
       "language": "TypeScript",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/gdg-rag-chatbot",
       "secondaryRepoUrl": "https://github.com/pranav-bhagath19/gdg-ragbot",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "satyacheck",
       "repoName": "Satyacheck",
       "title": "SatyaCheck",
       "description": "Bilingual English and Telugu fake news detector with risk scoring, red-flag pattern analysis, and an analytics dashboard.",
-      "tags": ["ML", "Full-stack"],
-      "tech": "Python · FastAPI · scikit-learn · HTMX · PostgreSQL",
+      "tags": [
+        "ML",
+        "Full-stack"
+      ],
+      "tech": "Python \u00b7 FastAPI \u00b7 scikit-learn \u00b7 HTMX \u00b7 PostgreSQL",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/Satyacheck",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "edu-vision-ai",
       "repoName": "EDU-VISION-AI",
       "title": "Edu Vision AI",
       "description": "AI education and computer vision project repository.",
-      "tags": ["CV", "ML"],
+      "tags": [
+        "CV",
+        "ML"
+      ],
       "tech": "Python",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/EDU-VISION-AI",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "skill-growth-navigator",
       "repoName": "Skill-Growth-Navigator",
       "title": "Skill Growth Navigator",
       "description": "Web platform centralizing internships, scholarships, and hackathons with AI-powered personalized recommendations and application tracking.",
-      "tags": ["LLM", "Full-stack"],
-      "tech": "TypeScript · AI Recommendations",
+      "tags": [
+        "LLM",
+        "Full-stack"
+      ],
+      "tech": "TypeScript \u00b7 AI Recommendations",
       "language": "TypeScript",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/Skill-Growth-Navigator",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "client-intelligence",
       "repoName": "CLIENT-INTELLIGENCE",
       "title": "Client Intelligence",
       "description": "Interactive coach co-pilot SPA analyzing multi-day client transcripts to extract metrics and flag high-risk situations.",
-      "tags": ["LLM", "Full-stack"],
-      "tech": "JavaScript · SPA",
+      "tags": [
+        "LLM",
+        "Full-stack"
+      ],
+      "tech": "JavaScript \u00b7 SPA",
       "language": "JavaScript",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/CLIENT-INTELLIGENCE",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "edge-ai-p-m",
       "repoName": "Edge-ai-p-m",
       "title": "Edge AI Predictive Maintenance",
       "description": "Edge AI predictive maintenance and anomaly detection system for aerospace and industrial heavy machinery sensor time-series data.",
-      "tags": ["ML"],
-      "tech": "Python · Sensor Time-Series",
+      "tags": [
+        "ML"
+      ],
+      "tech": "Python \u00b7 Sensor Time-Series",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/Edge-ai-p-m",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "certificate-automation",
       "repoName": "Certificate-Automation",
       "title": "Certificate Automation",
       "description": "Automated certificate generator and parallel email sender reading participant lists from Excel and rendering personalized PDFs.",
-      "tags": ["Full-stack"],
-      "tech": "Python · Excel · PDF · Gmail",
+      "tags": [
+        "Full-stack"
+      ],
+      "tech": "Python \u00b7 Excel \u00b7 PDF \u00b7 Gmail",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/Certificate-Automation",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "heart-disease-prediction",
       "repoName": "HEART-DISEASE-PREDICTION",
       "title": "Heart Disease Prediction",
       "description": "Classification model predicting heart disease presence from patient health metrics using K-Nearest Neighbors.",
-      "tags": ["ML"],
-      "tech": "Python · KNN · Classification",
+      "tags": [
+        "ML"
+      ],
+      "tech": "Python \u00b7 KNN \u00b7 Classification",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/HEART-DISEASE-PREDICTION",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "bank-marketing",
       "repoName": "Bank-Marketing",
       "title": "Bank Marketing Prediction",
       "description": "Machine learning classifier predicting bank term-deposit subscriptions using a scikit-learn Decision Tree.",
-      "tags": ["ML"],
-      "tech": "Python · scikit-learn · Decision Tree",
+      "tags": [
+        "ML"
+      ],
+      "tech": "Python \u00b7 scikit-learn \u00b7 Decision Tree",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/Bank-Marketing",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "titanic-survival",
       "repoName": "TITANIC-SURVIVAL",
       "title": "Titanic Survival Prediction",
       "description": "Machine learning project predicting passenger survival on the Titanic using logistic regression.",
-      "tags": ["ML"],
-      "tech": "Python · scikit-learn · pandas",
+      "tags": [
+        "ML"
+      ],
+      "tech": "Python \u00b7 scikit-learn \u00b7 pandas",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/TITANIC-SURVIVAL",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     },
     {
       "id": "adult-census-income",
       "repoName": "Adult-Census-Income",
       "title": "Adult Census Income",
       "description": "Tabular income classification machine learning repository.",
-      "tags": ["ML"],
-      "tech": "Python · Tabular ML",
+      "tags": [
+        "ML"
+      ],
+      "tech": "Python \u00b7 Tabular ML",
       "language": "Python",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/Adult-Census-Income",
       "demoUrl": "",
-      "image": ""
+      "image": "",
+      "screen": ""
     }
   ],
   "otherBuilds": [
@@ -212,65 +261,87 @@
       "repoName": "attendance-system",
       "title": "Swipe Attendance System",
       "description": "Swipe-based smart attendance management app built with Flutter and a Node.js JWT backend.",
-      "tags": ["Mobile", "Full-stack"],
-      "tech": "Dart · Flutter · Node.js",
+      "tags": [
+        "Mobile",
+        "Full-stack"
+      ],
+      "tech": "Dart \u00b7 Flutter \u00b7 Node.js",
       "language": "Dart",
       "year": "2026",
       "stars": 1,
       "repoUrl": "https://github.com/pranav-bhagath19/attendance-system",
-      "demoUrl": ""
+      "demoUrl": "",
+      "screen": "",
+      "image": ""
     },
     {
       "id": "vibhava-collections",
       "repoName": "Vibhava-Collections",
       "title": "Vibhava Collections",
       "description": "Responsive e-commerce web storefront for heritage sarees and dress materials.",
-      "tags": ["Full-stack"],
-      "tech": "TypeScript · Next.js · Tailwind CSS · Framer Motion",
+      "tags": [
+        "Full-stack"
+      ],
+      "tech": "TypeScript \u00b7 Next.js \u00b7 Tailwind CSS \u00b7 Framer Motion",
       "language": "TypeScript",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/Vibhava-Collections",
-      "demoUrl": ""
+      "demoUrl": "",
+      "screen": "",
+      "image": ""
     },
     {
       "id": "paisa-kyun-ruka",
       "repoName": "paisa-kyun-ruka",
       "title": "Paisa Kyun Ruka",
       "description": "Bilingual Hindi and English explainer for failed DBT welfare payments with an optional LLM simplify mode.",
-      "tags": ["Full-stack", "LLM"],
-      "tech": "JavaScript · Docker",
+      "tags": [
+        "Full-stack",
+        "LLM"
+      ],
+      "tech": "JavaScript \u00b7 Docker",
       "language": "JavaScript",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/paisa-kyun-ruka",
-      "demoUrl": ""
+      "demoUrl": "",
+      "screen": "",
+      "image": ""
     },
     {
       "id": "yatrasuraksha-backend",
       "repoName": "Yatrasuraksha-Backend",
       "title": "Yatra Suraksha Backend",
       "description": "Tourist safety monitoring and incident response backend with blockchain identity, location tracking, and anomaly detection.",
-      "tags": ["Full-stack"],
-      "tech": "JavaScript · Node.js · Blockchain",
+      "tags": [
+        "Full-stack"
+      ],
+      "tech": "JavaScript \u00b7 Node.js \u00b7 Blockchain",
       "language": "JavaScript",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/Yatrasuraksha-Backend",
-      "demoUrl": ""
+      "demoUrl": "",
+      "screen": "",
+      "image": ""
     },
     {
       "id": "backend",
       "repoName": "backend",
       "title": "Backend",
       "description": "Backend service repository.",
-      "tags": ["Full-stack"],
+      "tags": [
+        "Full-stack"
+      ],
       "tech": "JavaScript",
       "language": "JavaScript",
       "year": "2026",
       "stars": 0,
       "repoUrl": "https://github.com/pranav-bhagath19/backend",
-      "demoUrl": ""
+      "demoUrl": "",
+      "screen": "",
+      "image": ""
     }
   ]
 }
