@@ -1,11 +1,110 @@
 [
-  { "id": "h9", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" },
-  { "id": "h8", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" },
-  { "id": "h7", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" },
-  { "id": "h6", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" },
-  { "id": "h5", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" },
-  { "id": "h4", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" },
-  { "id": "h3", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" },
-  { "id": "h2", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" },
-  { "id": "h1", "name": "", "position": "", "achievement": "", "date": "", "photos": [], "repo": "", "description": "" }
+  {
+    "id": "h9",
+    "name": "Smart India Hackathon 2026 (Internal)",
+    "position": "Winner",
+    "achievement": "",
+    "date": "SEP-2026",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796308100/IMG_20260909_154311995_HDR.jpg"
+    ],
+    "repo": "",
+    "description": ""
+  },
+  {
+    "id": "h8",
+    "name": "KriyaTech 2026",
+    "position": "Winner",
+    "achievement": "",
+    "date": "AUG-2026",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796308101/IMG_20260818_170311133_HDR.jpg"
+    ],
+    "repo": "",
+    "description": ""
+  },
+  {
+    "id": "h7",
+    "name": "SparkTank 4.0 ",
+    "position": "Winners (Software Track)",
+    "achievement": "",
+    "date": "AUG-2026",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796309079/IMG-20260818-WA0013.jpg"
+    ],
+    "repo": "",
+    "description": ""
+  },
+  {
+    "id": "h6",
+    "name": "Innovit 2K26",
+    "position": "Special Appreciation",
+    "achievement": "",
+    "date": "MAR-2026",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796308097/IMG-20260311-WA0077.jpg"
+    ],
+    "repo": "",
+    "description": ""
+  },
+  {
+    "id": "h5",
+    "name": "BizVit 2026",
+    "position": "Winner",
+    "achievement": "",
+    "date": "FEB-2026",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796308100/IMG_6999.jpg"
+    ],
+    "repo": "",
+    "description": ""
+  },
+  {
+    "id": "h4",
+    "name": "Abhinava Hackathon",
+    "position": "Winner",
+    "achievement": "",
+    "date": "DEC-2025",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796308097/IMG_20251223_163152028_HDR.jpg"
+    ],
+    "repo": "",
+    "description": ""
+  },
+  {
+    "id": "h3",
+    "name": "Code Slayer 1.0",
+    "position": "RUNNER UP",
+    "achievement": "",
+    "date": "OCT-2025",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796308097/IMG-20251019-WA0011.jpg"
+    ],
+    "repo": "",
+    "description": ""
+  },
+  {
+    "id": "h2",
+    "name": "Smart India Hackathon 2025 (Internal)",
+    "position": "Winner",
+    "achievement": "",
+    "date": "SEP-2025",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796308097/IMG_4436.jpg"
+    ],
+    "repo": "",
+    "description": ""
+  },
+  {
+    "id": "h1",
+    "name": "HACKODYSSEY 1.0",
+    "position": "RUNNER UP",
+    "achievement": "",
+    "date": "APR-2025",
+    "photos": [
+      "https://res.cloudinary.com/kp5chww9/image/upload/v1796308099/IMG-20250423-WA0028.jpg"
+    ],
+    "repo": "",
+    "description": "IoT-Based Smart Parking System"
+  }
 ]
